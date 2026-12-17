@@ -27,7 +27,7 @@
     "oxlint-tsgolint": "7.0.2006",
     "swagger-typescript-api": "13.13.0",
     "typescript": "7.0.2",
-    "vite": "8.3.6",
+    "vite": "8.4.4",
     "vitest": "5.1.0"
   }
 }
